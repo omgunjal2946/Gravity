@@ -40,11 +40,11 @@ public class WebSocketConfig implements WebSocketMessageBrokerConfigurer {
     @Override
     public void registerStompEndpoints(StompEndpointRegistry registry) {
         registry.addEndpoint("/ws")
-                .setAllowedOriginPatterns("*")
+                .setAllowedOrigins("https://clinquant-smakager-88880a.netlify.app")
                 .withSockJS(); // Compatibility fallback
                 
         registry.addEndpoint("/ws")
-                .setAllowedOriginPatterns("*"); // Pure websockets mapping
+                .setAllowedOrigins("https://clinquant-smakager-88880a.netlify.app"); // Pure websockets mapping
     }
 
     @Override
